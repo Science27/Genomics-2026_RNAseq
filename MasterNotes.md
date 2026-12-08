@@ -52,7 +52,7 @@ Below are the bowtie sbatch scripts:
 
 [WTB1 bowtie script](Scripts/bowtie_WTB1_1)
 
-[WTB2 bowtie script](Scripts/bowtie/WTB2)
+[WTB2 bowtie script](Scripts/bowtie_WTB2_2)
 
 ### SAM conversion, sorting, and indexing (Samtools)
 Samtools was used to convert the SAM files to BAM files, a binary format that reduces file size. WTB1.SAM and WTB2.SAM were converted to WTB1.BAM and WTB2.BAM, respectively. The resulting BAM files were sorted by genomic coordinates, generating WTB1_sort.BAM and WTB2.srt.BAM. Index files were created for both sorted BAM files: WTB1_sort.BAM.bai and WTB2.srt.BAM.bai. 
