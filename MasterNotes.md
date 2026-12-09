@@ -115,6 +115,11 @@ Below are the bar graphs for each non-overlapping ontology and pathways:
 [Molecular Function](GO Results/geneontology_molecularfunction.png)
 [Pathway](GO Results/geneontology_pathway.png)
 
+[Biological Process](GO%20Results/geneontology_biologicalprocess.png)\
+[Cellular Component](GO%20Results/geneontology_cellularcomponent.png)\
+[Molecular Function](GO%20Results/geneontology_molecularfunction.png)\
+[Pathway](GO%20Results/geneontology_pathway.png)
+
 
 
 
