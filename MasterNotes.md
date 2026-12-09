@@ -59,9 +59,10 @@ Samtools was used to convert the SAM files to BAM files, a binary format that re
 
 # Counting aligned sequences (Htseq)
 Htseq was used to count the number of reads aligned to genes in the reference genome. The following commands were used to establish the HTSeq conda environment:
-`$ module load anaconda3
-$ conda create --name htseq
-$ conda init
-$ module load anaconda3
-$ conda activate htseq
-$ conda install -c bioconda htseq`
+`$ module load anaconda3\
+$ conda create --name htseq\
+$ conda init\
+$ module load anaconda3\
+$ conda activate htseq\
+$ conda install -c bioconda htseq`\
+
