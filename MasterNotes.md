@@ -116,6 +116,10 @@ Below are the bar graphs for each non-overlapping ontology and pathways:
 [Molecular Function](GO%20Results/geneontology_molecularfunction.png)\
 [Pathway](GO%20Results/geneontology_pathway.png)
 
+The molecular function GO analysis reveals that genes exhibiting elevated expression under thiamin-deficient conditions primarily have catalytic and transport functions. This supports the hypothesis that C. albicans upregulates genes involved in thiamin biosynthesis and the transport of essential materials in response to thiamin deficiency. Furthermore, pathway analysis identified two of the thirteen genes as being involved in thiamin biosynthesis, providing further support for this hypothesis.
+
+
+
 
 
 
