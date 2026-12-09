@@ -57,7 +57,7 @@ Below are the bowtie sbatch scripts:
 ### SAM conversion, sorting, and BAM indexing (Samtools)
 Samtools was used to convert the SAM files to BAM files, a binary format that reduces file size. WTB1.SAM and WTB2.SAM were converted to WTB1.BAM and WTB2.BAM, respectively. The the commands used were `samtools view -S -b WTB1.SAM > WTB1.BAM` and `samtools view -S -b WTB2.SAM > WTB2.BAM` The resulting BAM files were sorted by genomic coordinates, generating WTB1_sort.BAM and WTB2.srt.BAM. The commands used were `samtools sort WTB1.BAM -o WTB1_sort.BAM` and `samtools sort WTB2.BAM -o WTB2.srt.BAM`. Index files were created for both sorted BAM files: WTB1_sort.BAM.bai and WTB2.srt.BAM.bai. The commands used were `samtools index WTB1_sort.BAM` and `samtools index WTB2.srt.BAM`. 
 
-# Counting aligned sequences (Htseq)
+# Counting aligned sequences (HTSeq)
 Htseq was used to count the number of reads aligned to genes in the reference genome. The following commands were used to establish the HTSeq conda environment:
 `module load anaconda3`
 `conda create --name htseq`
@@ -66,5 +66,5 @@ Htseq was used to count the number of reads aligned to genes in the reference ge
 `conda activate htseq`
 `conda install -c bioconda htseq`
 
-The htseq scripts are htseq.SBATCH and htseq_WTB2.sbatch for read counting of WTB1_sort.BAM and WTB2.srt.BAM, respectively. Gene coordinates and annotations were referenced from the Candida albicans GTF file (GCF_000182965.3_ASM18296v3_genomic.gtf). WTB1_htseqCount and WTB2_htseqCount are the htseq output files containing read count by gene for the WTB1 and WTB2, respectivley. WTB1_htseqCount and WTB2_htseqCount each contained read counts for 6263 genes. The commands used to determine the number of genes were `grep -v '__' WTB1_htseqCount | wc -l` and `grep -v '__' WTB2_htseqCount | wc -l`
+The htseq scripts are htseq.SBATCH and htseq_WTB2.sbatch for read counting of WTB1_sort.BAM and WTB2.srt.BAM, respectively. Gene coordinates and annotations were referenced from the Candida albicans GTF file (GCF_000182965.3_ASM18296v3_genomic.gtf). WTB1_htseqCount and WTB2_htseqCount are the htseq output files containing read count by gene for the WTB1 and WTB2, respectivley. WTB1_htseqCount and WTB2_htseqCount had read counts evaluated for 6263 genes. The commands used to determine the number of genes were `grep -v '__' WTB1_htseqCount | wc -l` and `grep -v '__' WTB2_htseqCount | wc -l`. The number of re
 
