@@ -79,7 +79,7 @@ Differential expression analysis was performed for all three biological replicat
 
 Below is the DESeq Script:
 
-[DESeq Script](Scripts/calb_DESeq_script_Version 1.R)
+[DESeq Script](Scripts/calb_DESeq_script_Version%201.R)
 
 
 
