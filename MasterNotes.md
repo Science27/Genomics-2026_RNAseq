@@ -85,9 +85,9 @@ Below is the DESeq Script:
 
 Below are the PCA Plot and Volcano Plot:
 
-[PCA Plot](DESeq%20Results/TH-vTH+_pcaplot.png)\
+[PCA Plot](DESeq%20Results/TH-vTH+_pcaplot.png)
 
-[Volcano Plot](DESeq%20Results/volcano_TH-vTH+.png)\
+[Volcano Plot](DESeq%20Results/volcano_TH-vTH+.png)
 
 Principle Coordinate analysis was conducted on the 500 most variable genes. Each dot represents a biological replicate grown under either thiamine positive or thiamine deficient conditions, as indicated by dot color. Seperation along the PC2 axis reflection differences in gene expression between Candida albicans grown in thiamine positive and thiamine deficient conditions. Specifically, thiamine availability accounts for nine percent of variation in gene expression. However, eighty-eight percent of variation in gene expression is attributable to other factors, resulting in large differences in gene expression between biological replicates grown under the same conditions. For each condition, two of the three biological replicates cluster closely, while one exhibits signifigantly different gene expression. Because this pattern is repeated across both conditions, the biological replicates that deviate may be same and share a source of experimental error. For example, incorrect RNA extraction from that biological replicate could have occured. 
 
@@ -95,7 +95,7 @@ In the volcano plot, the X-axis (Log2 Fold Change) represents the fold change in
 
 Below are links to the All Genes Table & Significant Genes Table:
 
-[All Genes Table](DESeq%20Results/calb_TH-_v_TH+_allgenes.csv)\
+[All Genes Table](DESeq%20Results/calb_TH-_v_TH+_allgenes.csv)
 
 [Significant Genes Table](DESeq%20Results/signif_TH-vTH+_wnames.csv)
 
