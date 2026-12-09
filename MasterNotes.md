@@ -99,6 +99,10 @@ Below are links to the All Genes Table & Significant Genes Table:
 
 [Significant Genes Table](DESeq%20Results/signif_TH-vTH+_wnames.csv)
 
+### Assigning NCBI gene IDs to signifigant genes from RNAseq analysis
+A file (signig_gene_annot_info) containing the locus tag IDs of the signifigant genes was created. The command `grep -wFf signig_gene_annot_info GCF_000182965.3_ASM18296v3_genomic.gtf|grep "protein_coding"|cut -f9|cut -d ";" -f1,3,5 > add_annot_info` was used to gather the gene names and NCBI IDs for the genes exhibiting signifigant differences in expression. The resulting data was stored in a file named add_annot_info. The NCBI IDs and gene names were merged with the DESeq results into a file named NCBI_DESeq_Merge. 
+
+Below is NCBI_DESeq_Merge
 
 
 
