@@ -87,7 +87,7 @@ Below are the PCA Plot and Volcano Plot:
 <img width="845" height="282" alt="image" src="https://github.com/user-attachments/assets/e7e1f218-43be-4abe-b730-5200ddbddac2" />
 <img width="1000" height="750" alt="volcano_TH-vTH+" src="https://github.com/user-attachments/assets/3133b0db-e2a6-475a-936c-ba2259e143da" />
 
-
+Principle Coordinate analysis was conducted on the 500 most variable genes. Each dot represents a biological replicate grown with or without thiamine, as denoted by the dot color. The PC2 axis exhibits differences in gene expression between Candida albicans grown in thiamine positive and thiamine deficient conditions.  More specifically, nine percent of varaiation in gene expression results from whether the sample was grown in thiamine positive or thiamine negative conditions. However, eighty-eight percent of variation in gene expression is attributed to other factors and resulted in large differences in gene expression between biological replicates grown under the same conditions. Since one one of the three dots for each condition has significant differences in gene expression when compared to the respective dots of the same condtiions, they could be from the same biological replicate. Preparation of that biological replicate could have _____
 
 
 
