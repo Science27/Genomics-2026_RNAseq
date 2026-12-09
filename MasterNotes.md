@@ -74,3 +74,11 @@ Below are the bowtie sbatch scripts:
 
 [WTB2 htseq script](Scripts/htseq_WTB2.sbatch)
 
+### Differential expression analysis (DESeq2)
+Differential expression analysis was performed for all three biological replicates across the two conditions (thi+/thi-). A folder titled htseq_counts was created to store six htseq files: one for each biological replicate in each condition. The files are TH_WTA1_htseqCount
+TH_WTB1_htseqCount
+TH_WTC1_htseqCount
+NTH_WTA2_htseqCount
+NTH_WTB2_htseqCount
+NTH_WTC2_htseqCount, with A/B/C indicating a biological replicate, NTH indicating thiamine deficient, TH indicating thiamine present. 
+
