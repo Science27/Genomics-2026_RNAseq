@@ -77,11 +77,20 @@ Below are the bowtie sbatch scripts:
 ### Differential expression analysis (DESeq2)
 Differential expression analysis was performed for all three biological replicates across the two conditions (thi+/thi-). A folder titled htseq_counts was created to store six htseq files: one for each biological replicate in each condition. The files are TH_WTA1_htseqCount, TH_WTB1_htseqCount, TH_WTC1_htseqCount, NTH_WTA2_htseqCount, NTH_WTB2_htseqCount, and NTH_WTC2_htseqCount, with A/B/C indicating biological replicates, NTH indicating thiamine deficient, TH indicating thiamine present. Analysis was carrier out by running an R-based DESeq script in R Studio. The basic workflow consist of DESeq database creatiion, filtering out genes with less than 10 reads across all samples, establishing thi+ as the reference, quality control and PCA visualization, differential expression analysis, volcano plot creation, and signifigance testing. 
 
-A second folder, DESeq results stores the results from the DESeq analysis, including a PCA plot (TH-vTH+_pcaplot.png), volcano plot (volcano_TH-vTH+.png), a table containing all genes that pass a 10 read count filter (calb_TH-_v_TH+_allgenes.csv), and genes exhibiting significant differences in gene expression between the thiamine and thiamine deficient conditions (signif_TH-vTH+_wnames.csv). Thirteen genes exhibited signigicant increase
+A second folder, DESeq results stores the results from the DESeq analysis, including a PCA plot (TH-vTH+_pcaplot.png), volcano plot (volcano_TH-vTH+.png), a table containing all genes that pass a 10 read count filter (calb_TH-_v_TH+_allgenes.csv), and genes exhibiting significant differences in gene expression between the thiamine and thiamine deficient conditions (signif_TH-vTH+_wnames.csv). Thirteen genes exhibited signigicant changes in gene expression between thiamine and thiamine deficient conditions. 
 
 Below is the DESeq Script:
 
 [DESeq Script](Scripts/calb_DESeq_script_Version%201.R)
+
+Below is the PCA Plot, Volcano Plot, All Genes Table, Significant Genes Table:
+
+[PCA Plot](DESeq Results/TH-vTH+_pcaplot.png)
+[Volcano Plot](DESeq Results/volcano_TH-vTH+.png)
+[All Genes Table](DESeq Results/calb_TH-_v_TH+_allgenes.csv)
+[Signifigant Genes Table](DESeq Results/signif_TH-vTH+_wnames.csv)
+
+
 
 
 
