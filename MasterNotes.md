@@ -106,6 +106,18 @@ Below is NCBI_DESeq_Merge:
 
 [Merged NCBI IDs & DESeq Data](DESeq%20Results/NCBI_DESeq_Merge.csv)
 
+### Gene Ontology
+The PANTHER Classification System was used to identify gene ontology (GO) terms associated with the genes experiencing elevated expression in thiamine deficient condtions.The NCBI gene IDs of the thirteen relevant genes were inputted into the PANTHER Classification System. Three non-overlapping ontologies were assessed: cellular component, biological process, and molecular function. Additionally, pathways were assessed. Results are displayed as bar charts, with the number of genes assigned to each GO category plotted on the y-axis.
+
+Below are the bar graphs for each non-overlapping ontology and pathways:
+[Biological Process](GO Results/geneontology_biologicalprocess.png)
+[Cellular Component](GO Results/geneontology_cellularcomponent.png)
+[Molecular Function](GO Results/geneontology_molecularfunction.png)
+[Pathway](GO Results/geneontology_pathway.png)
+
+
+
+
 
 
 
