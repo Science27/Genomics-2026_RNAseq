@@ -83,14 +83,13 @@ Below is the DESeq Script:
 
 [DESeq Script](Scripts/calb_DESeq_script_Version%201.R)
 
-Below is the PCA Plot, Volcano Plot, All Genes Table, Significant Genes Table:
-
-[PCA Plot](DESeq%20Results/TH-vTH+_pcaplot.png)\
-[Volcano Plot](DESeq%20Results/volcano_TH-vTH+.png)\
-[All Genes Table](DESeq%20Results/calb_TH-_v_TH+_allgenes.csv)\
-[Significant Genes Table](DESeq%20Results/signif_TH-vTH+_wnames.csv)
-
+Below are links to the PCA Plot, Volcano Plot, All Genes Table, Significant Genes Table:
 <img width="3600" height="3000" alt="TH-vTH+_pcaplot" src="https://github.com/user-attachments/assets/79c43beb-ed4f-4ef9-a57d-18c74614bbad" />
+<img width="4800" height="3600" alt="volcano_TH-vTH+" src="https://github.com/user-attachments/assets/3f05df8e-82bc-473f-9560-684c063694e3" />
+[signif_TH-vTH+_wnames.csv](https://github.com/user-attachments/files/36073635/signif_TH-vTH%2B_wnames.csv)
+
+
+
 
 
 
