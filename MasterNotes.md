@@ -90,6 +90,9 @@ Below is the PCA Plot, Volcano Plot, All Genes Table, Significant Genes Table:
 [All Genes Table](DESeq%20Results/calb_TH-_v_TH+_allgenes.csv)\
 [Significant Genes Table](DESeq%20Results/signif_TH-vTH+_wnames.csv)
 
+<img width="3600" height="3000" alt="TH-vTH+_pcaplot" src="https://github.com/user-attachments/assets/79c43beb-ed4f-4ef9-a57d-18c74614bbad" />
+
+
 
 
 
