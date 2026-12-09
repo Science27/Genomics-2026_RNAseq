@@ -80,5 +80,5 @@ TH_WTB1_htseqCount
 TH_WTC1_htseqCount
 NTH_WTA2_htseqCount
 NTH_WTB2_htseqCount
-NTH_WTC2_htseqCount, with A/B/C indicating a biological replicate, NTH indicating thiamine deficient, TH indicating thiamine present. 
+NTH_WTC2_htseqCount, with A/B/C indicating biological replicates, NTH indicating thiamine deficient, TH indicating thiamine present. 
 
