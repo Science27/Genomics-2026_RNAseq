@@ -84,7 +84,6 @@ Below is the DESeq Script:
 [DESeq Script](Scripts/calb_DESeq_script_Version%201.R)
 
 Below are the PCA Plot and Volcano Plot:
-<img width="3600" height="3000" alt="TH-vTH+_pcaplot" src="https://github.com/user-attachments/assets/79c43beb-ed4f-4ef9-a57d-18c74614bbad" /> <img width="4800" height="3600" alt="volcano_TH-vTH+" src="https://github.com/user-attachments/assets/3f05df8e-82bc-473f-9560-684c063694e3" />
 <img src="DESeq%20Results/TH-vTH+_pcaplot.png" alt="PCA Plot" width="450">
 <img src="DESeq%20Results/volcano_TH-vTH+.png" alt="Volcano Plot" width="450">
 
