@@ -75,5 +75,10 @@ Below are the bowtie sbatch scripts:
 [WTB2 htseq script](Scripts/htseq_WTB2.sbatch)
 
 ### Differential expression analysis (DESeq2)
-Differential expression analysis was performed for all three biological replicates across the two conditions (thi+/thi-). A folder titled htseq_counts was created to store six htseq files: one for each biological replicate in each condition. The files are TH_WTA1_htseqCount, TH_WTB1_htseqCount, TH_WTC1_htseqCount, NTH_WTA2_htseqCount, NTH_WTB2_htseqCount, and NTH_WTC2_htseqCount, with A/B/C indicating biological replicates, NTH indicating thiamine deficient, TH indicating thiamine present. A second folder, DESeq results was created to store output data from the DESeq script. 
+Differential expression analysis was performed for all three biological replicates across the two conditions (thi+/thi-). A folder titled htseq_counts was created to store six htseq files: one for each biological replicate in each condition. The files are TH_WTA1_htseqCount, TH_WTB1_htseqCount, TH_WTC1_htseqCount, NTH_WTA2_htseqCount, NTH_WTB2_htseqCount, and NTH_WTC2_htseqCount, with A/B/C indicating biological replicates, NTH indicating thiamine deficient, TH indicating thiamine present. Analysis was carrier out by running an R-based DESeq script in R Studio. A second folder, DESeq results stores the results from the DESeq analysis, including a PCA plot, volcano plot, 
+
+Below is the DESeq Script:
+[DESeq Script](Scripts/calb_DESeq_script_Version 1.R)
+
+
 
