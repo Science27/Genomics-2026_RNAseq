@@ -111,9 +111,12 @@ The PANTHER Classification System was used to identify gene ontology (GO) terms 
 
 Below are the bar graphs for each non-overlapping ontology and pathways:
 
-[Biological Process](GO%20Results/geneontology_biologicalprocess.png)\
-[Cellular Component](GO%20Results/geneontology_cellularcomponent.png)\
-[Molecular Function](GO%20Results/geneontology_molecularfunction.png)\
+[Biological Process](GO%20Results/geneontology_biologicalprocess.png)
+
+[Cellular Component](GO%20Results/geneontology_cellularcomponent.png)
+
+[Molecular Function](GO%20Results/geneontology_molecularfunction.png)
+
 [Pathway](GO%20Results/geneontology_pathway.png)
 
 The molecular function GO analysis reveals that genes exhibiting elevated expression under thiamin-deficient conditions primarily have catalytic (4) and transport functions (4). This supports the hypothesis that C. albicans upregulates genes involved in thiamin biosynthesis and the transport of essential materials in response to thiamin deficiency. A specific example of transport is the thiamine pathway transporter, which is upregulated in thiamine deficient conditions; it plays an essential role in moving thiamine into cells, suggesting that C. albicans responds to thiamine deficiency by attempting to maximize its utilization of the remainign thiamine. Furthermore, pathway analysis identified two genes as being involved in thiamin biosynthesis, providing further support for this hypothesis. For example, thiamine biosynthetic bifunctional enzyme experiences elevated expression under thyamine deficient condtions. 
